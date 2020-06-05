@@ -14,7 +14,7 @@ This topic provides a brief overview of reference applications built on Microchi
 ## Description
 This distribution package contains a variety of reference application projects that demonstrate the capabilities of Microchip’s 32-bit SAM and PIC MCUs using the MPLAB Harmony 3 software framework.
 
-The reference_apps repository contains applications that are built on Microchip 32-bit SAM and PIC development boards/kits. The development boards/kits provide support to exercise the features of MCU through additional hardware like displays, communication buses, transceivers, sensors, external memories, etc. The additional features are exercised either through hardware available on the MCU development boards/kits or are available as plugins through interface headers like mikroBUS Click or Xplained Pro extensions. 
+The `reference_apps` repository contains applications that are built on Microchip 32-bit SAM and PIC development boards/kits. The development boards/kits provide support to exercise the features of MCU through additional hardware like displays, communication buses, transceivers, sensors, external memories, etc. The additional features are exercised either through hardware available on the MCU development boards/kits or are available as plugins through interface headers like mikroBUS Click or Xplained Pro extensions. 
 
 ### Application Types
 The **reference_apps** repository contains the following types of applications.
@@ -35,7 +35,7 @@ Each application example is accompanied by documentation in the form of a readme
 * Hardware Used
 * Software/Tools Used
 * Setup
-* Programming binary/hex file
+* Programming hex file
 * Programming/Debugging Application Project
 * Running the Demo
 * Comments
